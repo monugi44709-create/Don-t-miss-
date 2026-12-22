@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Global Currency</string>
+    <string name="full_app_title">Global Currency Converter</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_rates">Rates</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+</resources>

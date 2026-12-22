@@ -1,0 +1,6 @@
+{
+  "name": "Global Currency",
+  "description": "All-in-one currency converter supporting 150+ world currencies with live exchange rates, offline caching, historical charts, calculator, favorites, and conversion history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
